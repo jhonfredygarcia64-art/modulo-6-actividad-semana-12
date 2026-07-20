@@ -1,0 +1,11 @@
+Un ciudadano ingresa a la plataforma e inicia sesión con su usuario.
+
+Completa un formulario para crear una nueva causa con un título y una breve descripción.
+
+La causa se guarda automáticamente en la base de datos y queda visible para los demás usuarios.
+
+Otros ciudadanos pueden leer la información y hacer clic en el botón "Apoyar" para respaldar la causa.
+
+El sistema registra cada apoyo y actualiza el contador de participantes en tiempo real.
+
+Cuando la causa reúne los apoyos necesarios, el sistema genera automáticamente un documento PDF con la petición para que pueda ser compartido o presentado ante la entidad correspondiente.

@@ -1,0 +1,24 @@
+Modelo de datos simple
+Entidad: Causa
+
+Campos principales:
+
+34/52
+trendy/tienda
+tienda demaquillaje
+11/06/2026
+
+¿Para qué sirve?
+La entidad Causa almacena la información de cada iniciativa o propuesta creada por la comunidad, permitiendo que los ciudadanos la conozcan y puedan apoyarla.
+
+Entidad: Apoyo
+
+Campos principales:
+
+36/75
+36/75
+anikka
+14/0272025
+
+¿Para qué sirve?
+La entidad Apoyo registra las personas que respaldan una causa. También permite llevar el conteo de apoyos y hacer seguimiento a la participación de la comunidad.V
